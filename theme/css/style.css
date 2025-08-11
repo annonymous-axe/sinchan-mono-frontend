@@ -7697,6 +7697,17 @@ button.bg-smoke:focus {
   border: 0;
 }
 
+.data-table-actions{
+  font-size: large;
+  color: #adb5bd;
+}
+
+.data-table-actions:hover{
+  cursor: pointer;
+  font-size: large;
+  color: white;
+}
+
 .sr-only-focusable:active, .sr-only-focusable:focus {
   position: static;
   width: auto;

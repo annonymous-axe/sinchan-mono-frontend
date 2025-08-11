@@ -299,35 +299,7 @@ $(document).ready(function () {
   }
 
   /*======== 11. TOASTER ========*/
-  var toaster = $("#toaster");
-  function callToaster(positionClass) {
-    toastr.options = {
-      closeButton: true,
-      debug: false,
-      newestOnTop: false,
-      progressBar: true,
-      positionClass: positionClass,
-      preventDuplicates: false,
-      onclick: null,
-      showDuration: "300",
-      hideDuration: "1000",
-      timeOut: "5000",
-      extendedTimeOut: "1000",
-      showEasing: "swing",
-      hideEasing: "linear",
-      showMethod: "fadeIn",
-      hideMethod: "fadeOut",
-    };
-    toastr.success("Welcome to Mono Dashboard", "Howdy!");
-  }
 
-  if (toaster.length != 0) {
-    if (document.dir != "rtl") {
-      callToaster("toast-top-right");
-    } else {
-      callToaster("toast-top-left");
-    }
-  }
 
   /*======== 12. INFO BAR ========*/
   var infoTeoaset = $(
@@ -369,46 +341,7 @@ $(document).ready(function () {
   NProgress.done();
 
   /*======== 14. DATA TABLE ========*/
-  var productsTable = $("#productsTable");
-  if (productsTable.length != 0) {
-    productsTable.DataTable({
-      info: false,
-      lengthChange: false,
-      lengthMenu: [
-        [5, 10, 15, -1],
-        [5, 10, 15, "All"],
-      ],
-      scrollX: true,
-      order: [[2, "asc"]],
-      columnDefs: [
-        {
-          orderable: false,
-          targets: [, 0, 6, -1],
-        },
-      ],
-      language: {
-        search: "_INPUT_",
-        searchPlaceholder: "Search...",
-      },
-    });
-  }
 
-  var productSale = $("#product-sale");
-  if (productSale.length != 0) {
-    productSale.DataTable({
-      info: false,
-      paging: false,
-      searching: false,
-      scrollX: true,
-      order: [[0, "asc"]],
-      columnDefs: [
-        {
-          orderable: false,
-          targets: [-1],
-        },
-      ],
-    });
-  }
 
   /*======== 15. OWL CAROUSEL ========*/
   var slideOnly = $(".slide-only");
